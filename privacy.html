@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — CleanBox: Email Cleaner</title>
+  <style>
+    :root {
+      --bg: #0b0f19;
+      --surface: #131a2a;
+      --border: #1e293b;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      padding: 2rem 1.25rem;
+    }
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-bottom: 2rem;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 2.5rem;
+    }
+    .brand {
+      font-size: 1.25rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+    nav a {
+      color: var(--muted);
+      text-decoration: none;
+      margin-left: 1.5rem;
+      font-size: 0.95rem;
+    }
+    nav a:hover { color: var(--accent); }
+    h1 {
+      font-size: 2rem;
+      margin-bottom: 0.5rem;
+    }
+    .updated {
+      color: var(--muted);
+      font-size: 0.9rem;
+      margin-bottom: 2rem;
+    }
+    h2 {
+      font-size: 1.2rem;
+      margin-top: 2rem;
+      margin-bottom: 0.6rem;
+      color: var(--accent);
+    }
+    p, ul {
+      color: #cbd5e1;
+      margin-bottom: 1rem;
+    }
+    ul {
+      padding-left: 1.4rem;
+    }
+    li {
+      margin-bottom: 0.4rem;
+    }
+    .callout {
+      background: var(--surface);
+      border-left: 3px solid var(--accent);
+      padding: 1rem 1.25rem;
+      border-radius: 6px;
+      margin: 1.25rem 0;
+      color: var(--text);
+    }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    a:hover { text-decoration: underline; }
+    footer {
+      border-top: 1px solid var(--border);
+      margin-top: 3rem;
+      padding-top: 1.5rem;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">CleanBox: Email Cleaner</div>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="privacy.html">Privacy Policy</a>
+      </nav>
+    </header>
+
+    <main>
+      <h1>Privacy Policy</h1>
+      <p class="updated">Last updated: November 29, 2026</p>
+
+      <p>
+        CleanBox: Email Cleaner ("CleanBox") is a 100% client-side mobile application. We respect your privacy and designed CleanBox so that your email data and authentication credentials never leave your device.
+      </p>
+
+      <h2>1. On-Device Processing &amp; Zero External Servers</h2>
+      <p>
+        CleanBox processes all email headers, metadata, and OAuth tokens strictly on your device:
+      </p>
+      <ul>
+        <li><strong>No Backend Server:</strong> CleanBox has no developer-operated or third-party backend servers. All Gmail API requests go directly from your device to <code>gmail.googleapis.com</code>.</li>
+        <li><strong>Local Storage Only:</strong> Email metadata (such as sender addresses and <code>List-Unsubscribe</code> headers) is stored exclusively in a local SQLite database on your phone.</li>
+        <li><strong>Secure Token Storage:</strong> Google OAuth tokens are stored only in your device's hardware-backed secure storage (Android Keystore / iOS Keychain).</li>
+        <li><strong>No Data Transmission or Sale:</strong> We do not collect, transmit, store, sell, or share your emails, contacts, or personal data with any external server or third party.</li>
+      </ul>
+
+      <h2>2. Google API Services &amp; Limited Use Disclosure</h2>
+      <p>
+        CleanBox requests access to your Google account (<code>openid</code>, <code>userinfo.email</code>, <code>userinfo.profile</code>, and <code>https://www.googleapis.com/auth/gmail.modify</code>) solely to:
+      </p>
+      <ul>
+        <li>Display your signed-in email address in the app.</li>
+        <li>Scan <code>List-Unsubscribe</code> headers in your inbox locally on your device.</li>
+        <li>Allow you to batch-trash unwanted promotional emails at your explicit request.</li>
+      </ul>
+
+      <div class="callout">
+        CleanBox's use and transfer to any other app of information received from Google APIs will adhere to the Google API Services User Data Policy, including the Limited Use requirements.
+      </div>
+
+      <h2>3. Data Retention &amp; Deletion</h2>
+      <p>
+        Because all data is stored locally on your device, you can delete all locally cached metadata at any time by clearing the app's data or uninstalling CleanBox. You can also revoke CleanBox's access to your Google account at any time from your <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">Google Account Permissions</a> page.
+      </p>
+
+      <h2>4. Contact</h2>
+      <p>
+        If you have any questions about this Privacy Policy, please contact us at <a href="mailto:sundeepmsrit@gmail.com">sundeepmsrit@gmail.com</a>.
+      </p>
+    </main>
+
+    <footer>
+      © 2026 CleanBox: Email Cleaner · <a href="index.html">Back to Home</a>
+    </footer>
+  </div>
+</body>
+</html>
