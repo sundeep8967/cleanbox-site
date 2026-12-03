@@ -104,7 +104,7 @@
 
     <main>
       <h1>Privacy Policy</h1>
-      <p class="updated">Last updated: November 29, 2026</p>
+      <p class="updated">Last updated: December 3, 2026</p>
 
       <p>
         CleanBox: Email Cleaner ("CleanBox") is a 100% client-side mobile application. We respect your privacy and designed CleanBox so that your email data and authentication credentials never leave your device.
@@ -135,12 +135,23 @@
         CleanBox's use and transfer to any other app of information received from Google APIs will adhere to the Google API Services User Data Policy, including the Limited Use requirements.
       </div>
 
-      <h2>3. Data Retention &amp; Deletion</h2>
+      <h2>3. Data Protection Mechanisms for Sensitive Data</h2>
+      <p>
+        CleanBox implements strict technical and organizational safeguards to protect all Google user data and sensitive credentials:
+      </p>
+      <ul>
+        <li><strong>Encryption in Transit:</strong> All network requests between your device and Google APIs (<code>gmail.googleapis.com</code> and <code>oauth2.googleapis.com</code>) are encrypted using HTTPS / TLS 1.2+.</li>
+        <li><strong>Encryption at Rest:</strong> OAuth 2.0 access and refresh tokens are encrypted at rest using hardware-backed operating system keystores (Android Keystore / iOS Keychain via <code>FlutterSecureStorage</code>). Local email metadata is isolated within the application's private OS-enforced storage sandbox.</li>
+        <li><strong>Access Controls &amp; Least Privilege:</strong> Only the authenticated user on their own physical device can access the locally stored data. No developer, employee, or third party has remote access to user data or OAuth tokens.</li>
+        <li><strong>Token Revocation:</strong> Disconnecting your account inside CleanBox immediately revokes the OAuth token via Google's revocation endpoint (<code>oauth2.googleapis.com/revoke</code>) and wipes local credentials.</li>
+      </ul>
+
+      <h2>4. Data Retention &amp; Deletion</h2>
       <p>
         Because all data is stored locally on your device, you can delete all locally cached metadata at any time by clearing the app's data or uninstalling CleanBox. You can also revoke CleanBox's access to your Google account at any time from your <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">Google Account Permissions</a> page.
       </p>
 
-      <h2>4. Contact</h2>
+      <h2>5. Contact</h2>
       <p>
         If you have any questions about this Privacy Policy, please contact us at <a href="mailto:sundeepmsrit@gmail.com">sundeepmsrit@gmail.com</a>.
       </p>
